@@ -1,5 +1,6 @@
 import {useSelector, useDispatch} from 'react-redux'
-import {deleteBook} from '../../redux/books/ActionCreators';
+import {BsBookmarkStarFill, BsBookmarkStar} from 'react-icons/bs';
+import {deleteBook,toggleFavorite} from '../../redux/books/ActionCreators';
 import './BookList.css'
 
 const BookList = () => {
@@ -8,6 +9,10 @@ const BookList = () => {
 
   const handleDeleteBook = (id) => {
     dispatch(deleteBook(id));
+  }
+
+  const handleToggleFavorite = (id) => {
+    dispatch(toggleFavorite(id));
   }
 
   return (
@@ -22,7 +27,20 @@ const BookList = () => {
             <div className='book-info'>
               {++i}. {book.title} by <strong>{book.author}</strong>
             </div>
-            <button onClick={() => handleDeleteBook(book.id)} className='book-actions'>Delete</button>
+            <div className='book-actions'>
+              <span onClick={() => handleToggleFavorite(book.id)}>
+                {book.isFavorite ? (
+                  <BsBookmarkStarFill className='star-icon'/>
+                ) : (
+                  <BsBookmarkStar className='star-icon'/>
+                )
+                }
+              </span>
+            <button onClick={() => handleDeleteBook(book.id)}
+            >
+              Delete
+            </button>
+            </div>
           </li>
         ))}
       </ul>
