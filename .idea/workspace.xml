@@ -4,17 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Added BookForm,BookList and Filter components">
-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionCreators.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionTypes.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/books/reducer.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/store.js" afterDir="false" />
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Initialize Redux, add and display books">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/main.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/main.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,7 +75,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
-      <workItem from="1741013634393" duration="6834000" />
+      <workItem from="1741013634393" duration="7428000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -98,7 +93,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741016348622</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Initialize Redux, add and display books">
+      <option name="closed" value="true" />
+      <created>1741024171120</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1741024171120</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -118,6 +121,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial React App" />
     <MESSAGE value="Added BookForm,BookList and Filter components" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added BookForm,BookList and Filter components" />
+    <MESSAGE value="Initialize Redux, add and display books" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initialize Redux, add and display books" />
   </component>
 </project>
