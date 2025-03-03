@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Added book id">
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Delete book by id">
+      <change afterPath="$PROJECT_DIR$/frontend/src/data/books.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/ActionCreators.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionCreators.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/ActionTypes.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionTypes.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/reducer.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/reducer.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/store.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/store.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +52,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\data" />
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\Filter" />
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\BookList" />
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\BookForm" />
@@ -76,7 +74,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
-      <workItem from="1741013634393" duration="8342000" />
+      <workItem from="1741013634393" duration="8964000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -110,7 +108,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741024498759</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Delete book by id">
+      <option name="closed" value="true" />
+      <created>1741025550954</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1741025550954</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -132,6 +138,7 @@
     <MESSAGE value="Added BookForm,BookList and Filter components" />
     <MESSAGE value="Initialize Redux, add and display books" />
     <MESSAGE value="Added book id" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added book id" />
+    <MESSAGE value="Delete book by id" />
+    <option name="LAST_COMMIT_MESSAGE" value="Delete book by id" />
   </component>
 </project>
