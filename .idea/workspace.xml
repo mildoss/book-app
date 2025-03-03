@@ -4,15 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Add random book">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Toggle favorite book">
+      <change afterPath="$PROJECT_DIR$/frontend/src/utils/createBookWithID.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/ActionCreators.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionCreators.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/ActionTypes.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/ActionTypes.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/books/reducer.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/books/reducer.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -79,7 +73,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
-      <workItem from="1741013634393" duration="9870000" />
+      <workItem from="1741013634393" duration="10175000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -129,7 +123,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741026065555</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Toggle favorite book">
+      <option name="closed" value="true" />
+      <created>1741027118130</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1741027118130</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -153,6 +155,7 @@
     <MESSAGE value="Added book id" />
     <MESSAGE value="Delete book by id" />
     <MESSAGE value="Add random book" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add random book" />
+    <MESSAGE value="Toggle favorite book" />
+    <option name="LAST_COMMIT_MESSAGE" value="Toggle favorite book" />
   </component>
 </project>
