@@ -4,14 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/frontend/src/App.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/frontend/src/index.css" afterDir="false" />
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Initial React App">
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.jsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JSX File" />
+        <option value="CSS File" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -30,16 +44,21 @@
     "Node.js.App.jsx.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master",
+    "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2024.3.1.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\Filter" />
+      <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\BookList" />
+      <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\BookForm" />
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src" />
     </key>
   </component>
@@ -58,11 +77,35 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
-      <workItem from="1741013634393" duration="601000" />
+      <workItem from="1741013634393" duration="2418000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial React App">
+      <option name="closed" value="true" />
+      <created>1741014434990</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1741014434990</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial React App" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial React App" />
   </component>
 </project>
