@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Toggle favorite book">
-      <change afterPath="$PROJECT_DIR$/frontend/src/utils/createBookWithID.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/redux/store.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/store.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,12 +26,17 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="31d50973e10a2f4d0cca9762334661c78f471747" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 0
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="2toLlWPASNpaiaRYF3xuSIcPpjB" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -38,6 +46,7 @@
   "keyToString": {
     "Node.js.App.jsx.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -45,6 +54,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Run",
     "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2024.3.1.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "vue.rearranger.settings.migration": "true"
   }
@@ -57,6 +67,24 @@
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src\components\BookForm" />
       <recent name="C:\Users\Vladoseg\Desktop\web-project\react-projects\react-redux\frontend\src" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/frontend/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.dev" />
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -74,6 +102,7 @@
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
       <workItem from="1741013634393" duration="10175000" />
+      <workItem from="1741096875971" duration="7096000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
