@@ -4,12 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Toggle favorite book">
-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" afterDir="false" />
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Filter redux slice and filter by title">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/store.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/store.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,7 +101,7 @@
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
       <workItem from="1741013634393" duration="10175000" />
-      <workItem from="1741096875971" duration="7096000" />
+      <workItem from="1741096875971" duration="8040000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -160,7 +159,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741027118130</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Filter redux slice and filter by title">
+      <option name="closed" value="true" />
+      <created>1741107673060</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1741107673060</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -185,6 +192,7 @@
     <MESSAGE value="Delete book by id" />
     <MESSAGE value="Add random book" />
     <MESSAGE value="Toggle favorite book" />
-    <option name="LAST_COMMIT_MESSAGE" value="Toggle favorite book" />
+    <MESSAGE value="Filter redux slice and filter by title" />
+    <option name="LAST_COMMIT_MESSAGE" value="Filter redux slice and filter by title" />
   </component>
 </project>

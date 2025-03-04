@@ -1,0 +1,76 @@
+Index: frontend/src/App.jsx
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import BookList from './components/BookList/BookLIst'\r\nimport BookForm from './components/BookForm/BookForm'\r\nimport Filter from './components/Filter/Filter'\r\nimport './App.css'\r\n\r\nfunction App() {\r\n  return (\r\n    <div className='app'>\r\n      <header className='app-header'>\r\n        <h1>BOOK LIBRARIY APP</h1>\r\n      </header>\r\n      <main className='app-main'>\r\n          <div className='app-left-column'>\r\n            <BookForm/>\r\n          </div>\r\n        <div className='app-right-column'>\r\n          <Filter/>\r\n          <BookList/>\r\n        </div>\r\n      </main>\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default App\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/frontend/src/App.jsx b/frontend/src/App.jsx
+--- a/frontend/src/App.jsx	(revision a93bbece07dbcb3b91f3c9fa95e3a073cbf958cc)
++++ b/frontend/src/App.jsx	(date 1741038776579)
+@@ -1,25 +1,25 @@
+-import BookList from './components/BookList/BookLIst'
+-import BookForm from './components/BookForm/BookForm'
+-import Filter from './components/Filter/Filter'
+-import './App.css'
++import BookList from "./components/BookList/BookList";
++import BookForm from "./components/BookForm/BookForm";
++import Filter from "./components/Filter/Filter";
++import "./App.css";
+ 
+ function App() {
+   return (
+-    <div className='app'>
+-      <header className='app-header'>
++    <div className="app">
++      <header className="app-header">
+         <h1>BOOK LIBRARIY APP</h1>
+       </header>
+-      <main className='app-main'>
+-          <div className='app-left-column'>
+-            <BookForm/>
+-          </div>
+-        <div className='app-right-column'>
+-          <Filter/>
+-          <BookList/>
++      <main className="app-main">
++        <div className="app-left-column">
++          <BookForm />
++        </div>
++        <div className="app-right-column">
++          <Filter />
++          <BookList />
+         </div>
+       </main>
+     </div>
+-  )
++  );
+ }
+ 
+-export default App
++export default App;
+Index: frontend/src/components/Filter/Filter.jsx
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>const Filter = () => {\r\n  return (\r\n    <div className='app-block filter'>\r\n        <h2>Filters</h2>\r\n    </div>\r\n  )\r\n}\r\n\r\nexport default Filter;
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/frontend/src/components/Filter/Filter.jsx b/frontend/src/components/Filter/Filter.jsx
+--- a/frontend/src/components/Filter/Filter.jsx	(revision a93bbece07dbcb3b91f3c9fa95e3a073cbf958cc)
++++ b/frontend/src/components/Filter/Filter.jsx	(date 1741027589133)
+@@ -1,7 +1,13 @@
++import './Filter.css'
+ const Filter = () => {
+   return (
+     <div className='app-block filter'>
+-        <h2>Filters</h2>
++        <div className='filter-group'>
++          <input
++            type='text'
++            placeholder='Filter by title...'
++          />
++        </div>
+     </div>
+   )
+ }
