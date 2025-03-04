@@ -1,11 +1,11 @@
 import {useSelector, useDispatch} from 'react-redux'
 import {BsBookmarkStarFill, BsBookmarkStar} from 'react-icons/bs';
-import {deleteBook,toggleFavorite} from '../../redux/books/ActionCreators';
+import {deleteBook, selectBooks, toggleFavorite} from '../../redux/slices/booksSlice';
 import './BookList.css'
 import {selectAuthorFilter, selectTitleFilter,selectOnlyFavoriteFilter} from "../../redux/slices/filterSlice.js";
 
 const BookList = () => {
-  const books = useSelector(state => state.books);
+  const books = useSelector(selectBooks);
   const titleFilter = useSelector(selectTitleFilter);
   const authorFilter = useSelector(selectAuthorFilter);
   const onlyFavoriteFilter = useSelector(selectOnlyFavoriteFilter);
