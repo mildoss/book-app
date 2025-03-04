@@ -4,12 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Filter by author">
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Favorite checkbox filter">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/App.jsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/Filter/Filter.jsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/slices/filterSlice.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,7 +99,7 @@
       <option name="presentableId" value="Default" />
       <updated>1741013633430</updated>
       <workItem from="1741013634393" duration="10175000" />
-      <workItem from="1741096875971" duration="9843000" />
+      <workItem from="1741096875971" duration="10737000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -176,7 +173,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741108816506</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Favorite checkbox filter">
+      <option name="closed" value="true" />
+      <created>1741111854386</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1741111854386</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -203,6 +208,7 @@
     <MESSAGE value="Toggle favorite book" />
     <MESSAGE value="Filter redux slice and filter by title" />
     <MESSAGE value="Filter by author" />
-    <option name="LAST_COMMIT_MESSAGE" value="Filter by author" />
+    <MESSAGE value="Favorite checkbox filter" />
+    <option name="LAST_COMMIT_MESSAGE" value="Favorite checkbox filter" />
   </component>
 </project>
