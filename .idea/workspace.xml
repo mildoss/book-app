@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Add random book via API">
-      <change beforePath="$PROJECT_DIR$/frontend/src/utils/createBookWithID.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/utils/createBookWithID.js" afterDir="false" />
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Add book source">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -103,7 +105,7 @@
       <workItem from="1741096875971" duration="10737000" />
       <workItem from="1741119907558" duration="7000" />
       <workItem from="1741126086711" duration="746000" />
-      <workItem from="1741178375059" duration="1514000" />
+      <workItem from="1741178375059" duration="2282000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -201,7 +203,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741179837833</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Add book source">
+      <option name="closed" value="true" />
+      <created>1741180204012</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1741180204012</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -231,6 +241,7 @@
     <MESSAGE value="Favorite checkbox filter" />
     <MESSAGE value="Created api service" />
     <MESSAGE value="Add random book via API" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add random book via API" />
+    <MESSAGE value="Add book source" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add book source" />
   </component>
 </project>
