@@ -1,9 +1,10 @@
 import {useState} from "react";
 import {useDispatch} from "react-redux";
 import {addBook, fetchBook} from "../../redux/slices/booksSlice";
+import {setError} from "../../redux/slices/errorSlice";
 import createBookWithID from "../../utils/createBookWithID";
-import booksData from "../../data/books.json"
-import './BookForm.css'
+import booksData from "../../data/books.json";
+import './BookForm.css';
 
 const BookForm = () => {
   const [title, setTitle] = useState('');
@@ -13,7 +14,7 @@ const BookForm = () => {
   const handleAddRandomBook = () => {
       const randomIndex = Math.floor(Math.random() * booksData.length);
       const randomBook = booksData[randomIndex];
-      const randomBookWithId = createBookWithID(randomBook, 'random')
+      const randomBookWithId = createBookWithID(randomBook, 'random');
       dispatch(addBook(randomBookWithId));
   }
 
@@ -21,14 +22,17 @@ const BookForm = () => {
     e.preventDefault();
     if (title && author) {
       const book = createBookWithID({title, author}, 'manual');
-      dispatch(addBook(book))
+      dispatch(addBook(book));
       setTitle('');
       setAuthor('');
+    }
+    else {
+      dispatch(setError('You must fill title and author!'));
     }
   }
 
   const handleAddRandomBookViaAPI = () => {
-      dispatch(fetchBook())
+      dispatch(fetchBook());
   }
 
   return (
@@ -53,7 +57,7 @@ const BookForm = () => {
           />
         </div>
         <button type='submit'>Add Book</button>
-        <button type='submit' onClick={handleAddRandomBook}>Add Random</button>
+        <button type='button' onClick={handleAddRandomBook}>Add Random</button>
         <button type='button' onClick={handleAddRandomBookViaAPI}>Add random via API</button>
       </form>
     </div>
