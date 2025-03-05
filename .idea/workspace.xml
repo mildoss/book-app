@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Dispatch error in the async thunk">
+    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Added isLoading and spinner in the BookForm">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/api/index.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/api/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/api/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/api/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -107,7 +105,7 @@
       <workItem from="1741096875971" duration="10737000" />
       <workItem from="1741119907558" duration="7000" />
       <workItem from="1741126086711" duration="746000" />
-      <workItem from="1741178375059" duration="11767000" />
+      <workItem from="1741178375059" duration="13615000" />
     </task>
     <task id="LOCAL-00001" summary="Initial React App">
       <option name="closed" value="true" />
@@ -253,7 +251,15 @@
       <option name="project" value="LOCAL" />
       <updated>1741200831649</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="Added isLoading and spinner in the BookForm">
+      <option name="closed" value="true" />
+      <created>1741202197459</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1741202197459</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -289,6 +295,7 @@
     <MESSAGE value="Added errorSlice" />
     <MESSAGE value="Error component with toast notifications" />
     <MESSAGE value="Dispatch error in the async thunk" />
-    <option name="LAST_COMMIT_MESSAGE" value="Dispatch error in the async thunk" />
+    <MESSAGE value="Added isLoading and spinner in the BookForm" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added isLoading and spinner in the BookForm" />
   </component>
 </project>
