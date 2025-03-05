@@ -1,0 +1,96 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"AutoImportSettings\">\r\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\r\n  </component>\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"7f4f8682-0bff-405f-9008-996bf9c786cf\" name=\"Changes\" comment=\"Favorite checkbox filter\">\r\n      <change afterPath=\"$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/frontend/src/redux/store.js\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/frontend/src/redux/store.js\" afterDir=\"false\" />\r\n    </list>\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"FileTemplateManagerImpl\">\r\n    <option name=\"RECENT_TEMPLATES\">\r\n      <list>\r\n        <option value=\"JSX File\" />\r\n        <option value=\"CSS File\" />\r\n        <option value=\"JavaScript File\" />\r\n      </list>\r\n    </option>\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\r\n      <map>\r\n        <entry key=\"$PROJECT_DIR$\" value=\"31d50973e10a2f4d0cca9762334661c78f471747\" />\r\n      </map>\r\n    </option>\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n  </component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;customColor&quot;: &quot;&quot;,\r\n  &quot;associatedIndex&quot;: 0\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"2toLlWPASNpaiaRYF3xuSIcPpjB\" />\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"Node.js.App.jsx.executor\": \"Run\",\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"RunOnceActivity.git.unshallow\": \"true\",\r\n    \"git-widget-placeholder\": \"b4a58801\",\r\n    \"list.type.of.created.stylesheet\": \"CSS\",\r\n    \"node.js.detected.package.eslint\": \"true\",\r\n    \"node.js.detected.package.tslint\": \"true\",\r\n    \"node.js.selected.package.eslint\": \"(autodetect)\",\r\n    \"node.js.selected.package.tslint\": \"(autodetect)\",\r\n    \"nodejs_package_manager_path\": \"npm\",\r\n    \"npm.dev.executor\": \"Run\",\r\n    \"ts.external.directory.path\": \"C:\\\\Program Files\\\\JetBrains\\\\WebStorm 2024.3.1.1\\\\plugins\\\\javascript-plugin\\\\jsLanguageServicesImpl\\\\external\",\r\n    \"vue.rearranger.settings.migration\": \"true\"\r\n  }\r\n}]]></component>\r\n  <component name=\"RecentsManager\">\r\n    <key name=\"MoveFile.RECENT_KEYS\">\r\n      <recent name=\"C:\\Users\\Vladoseg\\Desktop\\web-project\\react-projects\\react-redux\\frontend\\src\\data\" />\r\n      <recent name=\"C:\\Users\\Vladoseg\\Desktop\\web-project\\react-projects\\react-redux\\frontend\\src\\components\\Filter\" />\r\n      <recent name=\"C:\\Users\\Vladoseg\\Desktop\\web-project\\react-projects\\react-redux\\frontend\\src\\components\\BookList\" />\r\n      <recent name=\"C:\\Users\\Vladoseg\\Desktop\\web-project\\react-projects\\react-redux\\frontend\\src\\components\\BookForm\" />\r\n      <recent name=\"C:\\Users\\Vladoseg\\Desktop\\web-project\\react-projects\\react-redux\\frontend\\src\" />\r\n    </key>\r\n  </component>\r\n  <component name=\"RunManager\">\r\n    <configuration name=\"dev\" type=\"js.build_tools.npm\" temporary=\"true\" nameIsGenerated=\"true\">\r\n      <package-json value=\"$PROJECT_DIR$/frontend/package.json\" />\r\n      <command value=\"run\" />\r\n      <scripts>\r\n        <script value=\"dev\" />\r\n      </scripts>\r\n      <node-interpreter value=\"project\" />\r\n      <envs />\r\n      <method v=\"2\" />\r\n    </configuration>\r\n    <recent_temporary>\r\n      <list>\r\n        <item itemvalue=\"npm.dev\" />\r\n        <item itemvalue=\"npm.dev\" />\r\n        <item itemvalue=\"npm.dev\" />\r\n      </list>\r\n    </recent_temporary>\r\n  </component>\r\n  <component name=\"SharedIndexes\">\r\n    <attachedChunks>\r\n      <set>\r\n        <option value=\"bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-WS-243.22562.222\" />\r\n      </set>\r\n    </attachedChunks>\r\n  </component>\r\n  <component name=\"SpellCheckerSettings\" RuntimeDictionaries=\"0\" Folders=\"0\" CustomDictionaries=\"0\" DefaultDictionary=\"application-level\" UseSingleDictionary=\"true\" transferred=\"true\" />\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"7f4f8682-0bff-405f-9008-996bf9c786cf\" name=\"Changes\" comment=\"\" />\r\n      <created>1741013633430</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1741013633430</updated>\r\n      <workItem from=\"1741013634393\" duration=\"10175000\" />\r\n      <workItem from=\"1741096875971\" duration=\"10737000\" />\r\n    </task>\r\n    <task id=\"LOCAL-00001\" summary=\"Initial React App\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741014434990</created>\r\n      <option name=\"number\" value=\"00001\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741014434990</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00002\" summary=\"Added BookForm,BookList and Filter components\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741016348622</created>\r\n      <option name=\"number\" value=\"00002\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741016348622</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00003\" summary=\"Initialize Redux, add and display books\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741024171120</created>\r\n      <option name=\"number\" value=\"00003\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00003\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741024171120</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00004\" summary=\"Added book id\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741024498759</created>\r\n      <option name=\"number\" value=\"00004\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00004\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741024498759</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00005\" summary=\"Delete book by id\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741025550954</created>\r\n      <option name=\"number\" value=\"00005\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00005\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741025550954</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00006\" summary=\"Add random book\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741026065555</created>\r\n      <option name=\"number\" value=\"00006\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00006\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741026065555</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00007\" summary=\"Toggle favorite book\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741027118130</created>\r\n      <option name=\"number\" value=\"00007\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00007\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741027118130</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00008\" summary=\"Filter redux slice and filter by title\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741107673060</created>\r\n      <option name=\"number\" value=\"00008\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00008\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741107673060</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00009\" summary=\"Filter by author\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741108816506</created>\r\n      <option name=\"number\" value=\"00009\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00009\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741108816506</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00010\" summary=\"Favorite checkbox filter\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1741111854386</created>\r\n      <option name=\"number\" value=\"00010\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00010\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1741111854386</updated>\r\n    </task>\r\n    <option name=\"localTasksCounter\" value=\"11\" />\r\n    <servers />\r\n  </component>\r\n  <component name=\"TypeScriptGeneratedFilesManager\">\r\n    <option name=\"version\" value=\"3\" />\r\n  </component>\r\n  <component name=\"Vcs.Log.Tabs.Properties\">\r\n    <option name=\"TAB_STATES\">\r\n      <map>\r\n        <entry key=\"MAIN\">\r\n          <value>\r\n            <State />\r\n          </value>\r\n        </entry>\r\n      </map>\r\n    </option>\r\n  </component>\r\n  <component name=\"VcsManagerConfiguration\">\r\n    <MESSAGE value=\"Initial React App\" />\r\n    <MESSAGE value=\"Added BookForm,BookList and Filter components\" />\r\n    <MESSAGE value=\"Initialize Redux, add and display books\" />\r\n    <MESSAGE value=\"Added book id\" />\r\n    <MESSAGE value=\"Delete book by id\" />\r\n    <MESSAGE value=\"Add random book\" />\r\n    <MESSAGE value=\"Toggle favorite book\" />\r\n    <MESSAGE value=\"Filter redux slice and filter by title\" />\r\n    <MESSAGE value=\"Filter by author\" />\r\n    <MESSAGE value=\"Favorite checkbox filter\" />\r\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"Favorite checkbox filter\" />\r\n  </component>\r\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 441adc0c39d742885797d23a905b466cb93fa6b2)
++++ b/.idea/workspace.xml	(date 1741114226188)
+@@ -4,13 +4,7 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Favorite checkbox filter">
+-      <change afterPath="$PROJECT_DIR$/frontend/src/redux/slices/booksSlice.js" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookForm/BookForm.jsx" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/components/BookList/BookLIst.jsx" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/frontend/src/redux/store.js" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/src/redux/store.js" afterDir="false" />
+-    </list>
++    <list default="true" id="7f4f8682-0bff-405f-9008-996bf9c786cf" name="Changes" comment="Created booksSlice instead of regular reducer" />
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+@@ -28,7 +22,7 @@
+   <component name="Git.Settings">
+     <option name="RECENT_BRANCH_BY_REPOSITORY">
+       <map>
+-        <entry key="$PROJECT_DIR$" value="31d50973e10a2f4d0cca9762334661c78f471747" />
++        <entry key="$PROJECT_DIR$" value="b4a588016de10e50bad72d7984ca478bf19c128f" />
+       </map>
+     </option>
+     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+@@ -47,7 +41,7 @@
+     "Node.js.App.jsx.executor": "Run",
+     "RunOnceActivity.ShowReadmeOnStart": "true",
+     "RunOnceActivity.git.unshallow": "true",
+-    "git-widget-placeholder": "b4a58801",
++    "git-widget-placeholder": "master",
+     "list.type.of.created.stylesheet": "CSS",
+     "node.js.detected.package.eslint": "true",
+     "node.js.detected.package.tslint": "true",
+@@ -185,13 +179,41 @@
+       <option name="project" value="LOCAL" />
+       <updated>1741111854386</updated>
+     </task>
+-    <option name="localTasksCounter" value="11" />
++    <task id="LOCAL-00011" summary="Created booksSlice instead of regular reducer">
++      <option name="closed" value="true" />
++      <created>1741114049097</created>
++      <option name="number" value="00011" />
++      <option name="presentableId" value="LOCAL-00011" />
++      <option name="project" value="LOCAL" />
++      <updated>1741114049097</updated>
++    </task>
++    <option name="localTasksCounter" value="12" />
+     <servers />
+   </component>
+   <component name="TypeScriptGeneratedFilesManager">
+     <option name="version" value="3" />
+   </component>
+   <component name="Vcs.Log.Tabs.Properties">
++    <option name="RECENT_FILTERS">
++      <map>
++        <entry key="Branch">
++          <value>
++            <list>
++              <RecentGroup>
++                <option name="FILTER_VALUES">
++                  <option value="master" />
++                </option>
++              </RecentGroup>
++              <RecentGroup>
++                <option name="FILTER_VALUES">
++                  <option value="HEAD" />
++                </option>
++              </RecentGroup>
++            </list>
++          </value>
++        </entry>
++      </map>
++    </option>
+     <option name="TAB_STATES">
+       <map>
+         <entry key="MAIN">
+@@ -213,6 +235,7 @@
+     <MESSAGE value="Filter redux slice and filter by title" />
+     <MESSAGE value="Filter by author" />
+     <MESSAGE value="Favorite checkbox filter" />
+-    <option name="LAST_COMMIT_MESSAGE" value="Favorite checkbox filter" />
++    <MESSAGE value="Created booksSlice instead of regular reducer" />
++    <option name="LAST_COMMIT_MESSAGE" value="Created booksSlice instead of regular reducer" />
+   </component>
+ </project>
+\ No newline at end of file
